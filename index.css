@@ -1,0 +1,75 @@
+/* Base Canvas Backdrop Configuration */
+body {
+  background-color: #fdf3e7;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+/* Master Wrapper Fluid Limits */
+.main-console-wrapper {
+  max-width: 1140px;
+}
+
+/* Common Pane Panel Structuring Rules */
+.pane-card {
+  background-color: #ffffff;
+  border: 1px solid #fae2cc;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(224, 185, 144, 0.1);
+}
+
+/* Ticket List Item UI Styling Definitions */
+.ticket-queue {
+  max-height: 520px;
+}
+
+.ticket-item {
+  border-color: #f3f4f6 !important;
+  transition: all 0.15s ease-in-out;
+  cursor: pointer;
+}
+
+.ticket-item:hover {
+  background-color: #fff9f3;
+}
+
+/* Selected Ticket Accent Bar Rule Overrides */
+.active-ticket {
+  background-color: #fff4e8 !important;
+  border-left: 4px solid #f0a04b !important;
+  border-color: #fbe4ce !important;
+}
+
+/* Component Level Sizing Overrides */
+.ticket-priority {
+  font-size: 0.65rem;
+  padding: 0.35em 0.65em;
+  letter-spacing: 0.05em;
+  border-radius: 0.25rem;
+}
+
+.small-pill {
+  font-size: 0.65rem;
+  padding: 0.25em 0.5em;
+}
+
+.small-text {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Reply Action Button Override rules */
+.btn-reply {
+  background-color: #fcbc05;
+  border: none;
+}
+
+.btn-reply:hover {
+  background-color: #e5aa03;
+}
+
+/* Utility Forms Overrides inside fields */
+.form-control:focus, .form-select:focus {
+  border-color: #f2ba7d;
+  box-shadow: 0 0 0 0.25rem rgba(252, 188, 5, 0.15);
+}

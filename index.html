@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT 10</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="index.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container py-4 main-console-wrapper">
+        <header class="d-flex justify-content-between align-items-center mb-4">
+            <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-headphones fs-4 text-dark"></i>
+                <h1 class="h4 fw-bold mb-0 text-dark">DeskFlow</h1>
+            </div>
+            <span class="badge bg-warning text-dark fw-bold px-2 py-1.5 rounded">3 open</span>
+        </header>
+        <div class="row g-4">
+            <aside class="col-12 col-md-5 col-lg-4">
+                <div class="card pane-card p-3 h-100">
+                    <div class="mb-3">
+                        <div class="input-group mb-2">
+                            <span class="input-group-text bg-white border-end-0 text-muted">
+                               <i class="bi bi-search"></i>
+                            </span>
+                            <input type="text" class="form-control border-start-0 ps-0" placeholder="Search tickets...">
+                        </div>
+                        <select class="form-select text-muted bg-white">
+                            <option selected>All statuses</option>
+                            <option>Open</option>
+                            <option>Pending</option>
+                            <option>Closed</option>
+                        </select>
+                    </div>
+                    <div class="list-group list-group-flush ticket-queue overflow-y-auto">
+                        <div class="list-group-item list-group-item-action ticket-item active-ticket p-3 mb-2 border rounded">
+                            <div class="d-flex justify-content-between align-items-start mb-1">
+                                <h6 class="fw-bold text-dark mb-0 text-truncate pe-2">Refund not received</h6>
+                                    <span class="badge bg-danger text-uppercase font-monospace ticket-priority">High</span>
+                                </div>
+                                <div class="text-muted d-flex align-items-center gap-1">
+                                    <span>Asha P.</span> &bull; <span>open</span>
+                                </div>
+                            </div>
+                            <div class="list-group-item list-group-item-action ticket-item p-3 mb-2 border rounded">
+                                </div><div class="d-flex justify-content-between align-items-start mb-1">
+                                    <h6 class="fw-bold text-dark mb-0 text-truncate pe-2">Cannot log in to app</h6>
+                                    <span class="badge bg-warning text-dark text-uppercase font-monospace ticket-priority">Med</span>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between mt-1">
+                                    <div class="text-muted">Rahul K. &bull; open</div>
+                                    <span class="badge bg-primary rounded-pill small-pill">1 new</span>
+                                </div>
+                            </div>
+                            <div class="list-group-item list-group-item-action ticket-item p-3 mb-2 border rounded">
+                                <div class="d-flex justify-content-between align-items-start mb-1">
+                                    <h6 class="fw-bold text-dark mb-0 text-truncate pe-2">Wrong item delivered</h6>
+                                    <span class="badge bg-danger text-uppercase font-monospace ticket-priority">High</span>
+                                </div>
+                                <div class="text-muted d-flex align-items-center gap-1">
+                                    <span>Meera S.</span> &bull; <span>pending</span>
+                                </div>
+                            </div>
+
+          <div class="list-group-item list-group-item-action ticket-item p-3 mb-2 border rounded">
+            <div class="d-flex justify-content-between align-items-start mb-1">
+              <h6 class="fw-bold text-dark mb-0 text-truncate pe-2">Invoice GST query</h6>
+              <span class="badge bg-secondary text-uppercase font-monospace ticket-priority">Low</span>
+            </div>
+            <div class="text-muted d-flex align-items-center gap-1">
+              <span>Vikram T.</span> &bull; <span>pending</span>
+            </div>
+          </div>
+
+          <div class="list-group-item list-group-item-action ticket-item p-3 mb-2 border rounded">
+            <div class="d-flex justify-content-between align-items-start mb-1">
+              <h6 class="fw-bold text-dark mb-0 text-truncate pe-2">App crashes on checkout</h6>
+              <span class="badge bg-danger text-uppercase font-monospace ticket-priority">High</span>
+            </div>
+            <div class="d-flex align-items-center justify-content-between mt-1">
+              <div class="text-muted">Neha R. &bull; open</div>
+              <span class="badge bg-primary rounded-pill small-pill">3 new</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </aside>
+
+    <main class="col-12 col-md-7 col-lg-8">
+      <div class="card pane-card p-4 h-100 d-flex flex-column justify-content-between">
+        
+        <div>
+          <div class="d-flex justify-content-between align-items-start mb-3">
+            <div>
+              <h2 class="h5 fw-bold text-dark mb-1">Refund not received</h2>
+              <div class="text-muted small">#1 &bull; opened by Asha P.</div>
+            </div>
+            <span class="badge bg-danger text-uppercase font-monospace ticket-priority">High</span>
+          </div>
+
+          <div class="row g-2 mb-4">
+            <div class="col-6">
+              <select class="form-select form-select-sm bg-white">
+                <option selected>open</option>
+                <option>pending</option>
+                <option>closed</option>
+              </select>
+            </div>
+            <div class="col-6">
+              <select class="form-select form-select-sm bg-white">
+                <option selected>Assign: me</option>
+                <option>Assign: unassigned</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="thread-timeline">
+            <div class="card card-message border p-3 bg-white mb-3">
+              <div class="fw-semibold text-muted small mb-2">Asha P.</div>
+              <p class="text-dark mb-0 small-text">I returned the order 5 days ago but no refund yet.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-3 border-top mt-4">
+          <button type="button" class="btn btn-warning fw-semibold d-inline-flex align-items-center gap-2 text-dark px-3 btn-reply">
+            <i class="bi bi-pen-fill small"></i> Reply
+          </button>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+</div>
+</body>
+</html>
